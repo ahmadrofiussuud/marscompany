@@ -1,0 +1,13 @@
+<svg width="1920" height="1200" viewBox="0 0 1920 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1200" fill="#1B1B1B"/>
+  <path d="M0 960L720 215L1920 690V1200H0V960Z" fill="#2D2D2D"/>
+  <path d="M720 215L1120 0H1920V690L720 215Z" fill="#3A3A3A"/>
+  <path d="M720 215L1060 1070H920L575 365L720 215Z" fill="#111111"/>
+  <path d="M1105 0L1290 0L1525 790L1394 742L1105 0Z" fill="#858585" fill-opacity=".35"/>
+  <path d="M208 1200L630 450L700 500L412 1200H208Z" fill="#888888" fill-opacity=".2"/>
+  <g stroke="#BDBDBD" stroke-opacity=".22">
+    <path d="M0 1040L720 215"/><path d="M0 1110L720 285"/><path d="M250 1200L820 215"/>
+    <path d="M720 215L1920 690"/><path d="M690 280L1920 755"/><path d="M660 345L1920 820"/>
+  </g>
+  <text x="92" y="1090" fill="#D8D8D8" fill-opacity=".34" font-family="monospace" font-size="18" letter-spacing="5">TEMPORARY LOCAL ARCHITECTURAL PLACEHOLDER</text>
+</svg>

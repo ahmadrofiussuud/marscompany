@@ -3,7 +3,7 @@ import { siteConfig } from "@/config/site";
 import "./globals.css";
 
 const title = "MARS Reka | Software House dan Solusi Digital Indonesia";
-const googleVerification = process.env.GOOGLE_SITE_VERIFICATION;
+const googleVerification = process.env.GOOGLE_SITE_VERIFICATION ?? "EYNn_eOPX0mmNaCYj8XHJMIGH3kJtgDupC6_LV5HXzQ";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -111,3 +111,4 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     </html>
   );
 }
+

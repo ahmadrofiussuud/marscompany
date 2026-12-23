@@ -8,7 +8,7 @@ export function AboutSection() {
             <h2 id="about-heading">Dibangun dengan tujuan.<br />Dirancang untuk berdampak.</h2>
           </div>
           <div className="about-copy">
-            <p className="lead">MARS adalah studio rekayasa perangkat lunak dan produk digital yang berfokus mengubah tantangan kompleks menjadi solusi teknologi yang praktis dan dapat diandalkan.</p>
+            <p className="lead">MARS Reka adalah studio rekayasa perangkat lunak dan produk digital yang berfokus mengubah tantangan kompleks menjadi solusi teknologi yang praktis dan dapat diandalkan.</p>
             <p>Kami memadukan desain yang terarah, pengembangan yang terstruktur, dan keahlian teknis untuk membangun sistem digital yang menjawab kebutuhan organisasi secara nyata.</p>
           </div>
         </div>

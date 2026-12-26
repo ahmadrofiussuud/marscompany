@@ -8,5 +8,6 @@ import { ProcessSection } from "@/components/sections/ProcessSection";
 import { ContactSection } from "@/components/sections/ContactSection";
 
 export default function HomePage() {
-  return <><a className="skip-link" href="#main-content">Skip to content</a><Header /><main id="main-content"><HeroSection /><AboutSection /><ServicesSection /><ProjectsSection /><ProcessSection /><ContactSection /></main><Footer /></>;
+  return <><a className="skip-link" href="#main-content">Lewati ke konten utama</a><Header /><main id="main-content"><HeroSection /><AboutSection /><ServicesSection /><ProjectsSection /><ProcessSection /><ContactSection /></main><Footer /></>;
 }
+

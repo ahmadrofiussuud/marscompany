@@ -6,7 +6,7 @@ export function Footer() {
       <div className="container footer-grid">
         <div>
           <a className="wordmark wordmark-light" href="#top">{siteConfig.shortName}</a>
-          <p className="footer-note">MARS Reka merancang dan mengembangkan software, website, serta produk digital untuk kebutuhan yang nyata.</p>
+          <p className="footer-note">MARS Reka merancang dan mengembangkan website, aplikasi web, serta sistem informasi untuk bisnis dan institusi.</p>
         </div>
         <div className="footer-column">
           <span className="footer-label">Navigasi</span>
@@ -17,14 +17,15 @@ export function Footer() {
         </div>
         <div className="footer-column">
           <span className="footer-label">Kontak</span>
-          {siteConfig.email ? <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a> : <span className="footer-muted">Email belum dikonfigurasi</span>}
+          {siteConfig.email && <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>}
           {siteConfig.whatsapp ? <a href={`https://wa.me/${siteConfig.whatsapp}`} target="_blank" rel="noreferrer">WhatsApp {siteConfig.phone}</a> : siteConfig.phone ? <a href={`tel:${siteConfig.phone}`}>{siteConfig.phone}</a> : <span className="footer-muted">Kanal resmi belum dikonfigurasi</span>}
         </div>
       </div>
       <div className="container footer-bottom">
-        <span>© {new Date().getFullYear()} {siteConfig.name}</span>
-        <span>Dibangun dengan ketelitian.</span>
+        <span>� {new Date().getFullYear()} {siteConfig.name}</span>
+        <span>Software house Indonesia</span>
       </div>
     </footer>
   );
 }
+

@@ -5,19 +5,20 @@ export function AboutSection() {
         <div className="section-grid section-grid-about">
           <div>
             <p className="eyebrow">01 / Tentang kami</p>
-            <h2 id="about-heading">Dibangun dengan tujuan.<br />Dirancang untuk berdampak.</h2>
+            <h2 id="about-heading">Memahami masalah sebelum membangun.<br />Merancang produk yang dapat digunakan.</h2>
           </div>
           <div className="about-copy">
-            <p className="lead">MARS Reka adalah studio rekayasa perangkat lunak dan produk digital yang berfokus mengubah tantangan kompleks menjadi solusi teknologi yang praktis dan dapat diandalkan.</p>
-            <p>Kami memadukan desain yang terarah, pengembangan yang terstruktur, dan keahlian teknis untuk membangun sistem digital yang menjawab kebutuhan organisasi secara nyata.</p>
+            <p className="lead">MARS Reka adalah software house yang membantu bisnis dan institusi merancang serta mengembangkan produk digital.</p>
+            <p>Kami memulai dari memahami tujuan dan alur kerja, lalu menerjemahkannya menjadi website, aplikasi, atau sistem informasi yang mudah dipahami dan dikembangkan.</p>
           </div>
         </div>
-        <div className="principles" aria-label="Company principles">
-          <div><span>01</span><strong>Ketelitian rekayasa</strong></div>
-          <div><span>02</span><strong>Pemahaman kebutuhan</strong></div>
-          <div><span>03</span><strong>Keandalan jangka panjang</strong></div>
+        <div className="principles" aria-label="Prinsip kerja MARS Reka">
+          <div><span>01</span><strong>Memahami masalah</strong></div>
+          <div><span>02</span><strong>Menjaga alur kerja</strong></div>
+          <div><span>03</span><strong>Menguji sebelum serah terima</strong></div>
         </div>
       </div>
     </section>
   );
 }
+

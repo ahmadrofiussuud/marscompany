@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "MARS Reka",
   shortName: "MARS",
   description:
-    "MARS Reka adalah software house Indonesia yang merancang dan mengembangkan website, aplikasi web, sistem informasi, UI/UX, dan solusi digital untuk bisnis serta institusi.",
+    "MARS Reka membantu bisnis dan institusi membangun website, aplikasi web, serta sistem informasi yang jelas digunakan dan mudah dikembangkan.",
   url: "https://marsreka.vercel.app",
   email: "",
   phone: "082142179454",
@@ -14,3 +14,4 @@ export const siteConfig = {
   placeholderNote:
     "Periksa ketersediaan merek, domain, kontak, dan akun media sosial sebelum dipublikasikan.",
 };
+

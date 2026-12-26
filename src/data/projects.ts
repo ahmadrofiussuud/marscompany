@@ -4,8 +4,8 @@ export const projects: Project[] = [
   {
     title: "Akademirofi",
     category: "Platform belajar",
-    description: "Platform belajar BMC, BPC, dan esai untuk membantu mahasiswa memahami konsep serta jalur pengembangan ide.",
-    scope: "Full-stack development · Product design",
+    description: "Platform belajar yang membantu mahasiswa memahami BMC, BPC, dan esai melalui materi yang terstruktur.",
+    scope: "Pengembangan full-stack � Desain produk",
     image: "/images/manual/akademirofi-desktop.webp",
     mobileImage: "/images/manual/akademirofi-mobile.webp",
     imageAlt: "Tampilan platform belajar Akademirofi",
@@ -15,8 +15,8 @@ export const projects: Project[] = [
   {
     title: "Pasar UMKM",
     category: "Katalog produk desa",
-    description: "Website Pasar UMKM Desa Caringin untuk menampilkan hasil bumi dan kerajinan lokal secara digital.",
-    scope: "Full-stack development · Katalog digital",
+    description: "Katalog digital untuk menampilkan hasil bumi, madu, dan kerajinan warga Desa Caringin.",
+    scope: "Pengembangan full-stack � Katalog digital",
     image: "/images/manual/image(5).webp",
     mobileImage: "/images/manual/image(6).webp",
     imageAlt: "Tampilan website Pasar UMKM Desa Caringin",
@@ -26,8 +26,8 @@ export const projects: Project[] = [
   {
     title: "ARAH",
     category: "Platform eksplorasi karier",
-    description: "Platform yang membantu mahasiswa mengenali potensi, menjelajahi peluang, dan merencanakan langkah karier.",
-    scope: "Product management · UI/UX",
+    description: "Platform yang membantu mahasiswa mengenali kapasitas diri, menemukan peluang, dan menyusun langkah karier.",
+    scope: "Manajemen produk � UI/UX",
     image: "/images/manual/image(7).webp",
     mobileImage: "/images/manual/image(8).webp",
     imageAlt: "Tampilan platform ARAH untuk eksplorasi karier",
@@ -37,8 +37,8 @@ export const projects: Project[] = [
   {
     title: "Gestory",
     category: "Edukasi kesehatan",
-    description: "Produk digital yang mengeksplorasi edukasi kesehatan melalui sensor gerak dan gestur tangan.",
-    scope: "Product development · UI/UX",
+    description: "Platform edukasi kesehatan yang menggunakan gestur tangan sebagai bagian dari aktivitas belajar.",
+    scope: "Pengembangan produk � UI/UX",
     image: "/images/manual/image(9).webp",
     mobileImage: "/images/manual/image(10).webp",
     imageAlt: "Tampilan platform edukasi kesehatan Gestory",
@@ -48,8 +48,8 @@ export const projects: Project[] = [
   {
     title: "SD Bustanuddin",
     category: "Website pendidikan",
-    description: "Website profil sekolah sebagai pusat informasi bagi siswa, wali murid, dan masyarakat.",
-    scope: "Web development · UI/UX",
+    description: "Website profil sekolah yang menyajikan informasi akademik, fasilitas, berita, dan pendaftaran.",
+    scope: "Pengembangan website � UI/UX",
     image: "/images/manual/image(20261223-062604).webp",
     mobileImage: "/images/manual/image(20261223-062616).webp",
     imageAlt: "Tampilan website profil SD Bustanuddin",
@@ -59,8 +59,8 @@ export const projects: Project[] = [
   {
     title: "Ekspedisi Nusantara",
     category: "Game edukasi matematika",
-    description: "Game edukasi matematika untuk siswa SD dengan pendekatan petualangan di berbagai wilayah Nusantara.",
-    scope: "Game concept · Educational design",
+    description: "Game edukasi matematika untuk siswa SD dengan alur petualangan dan pilihan karakter.",
+    scope: "Konsep game � Desain edukasi",
     image: "/images/manual/image(20261223-062633).webp",
     mobileImage: "/images/manual/image(20261223-062659).webp",
     imageAlt: "Tampilan game edukasi matematika Ekspedisi Nusantara",
@@ -70,8 +70,8 @@ export const projects: Project[] = [
   {
     title: "IfhamKids",
     category: "Belajar bahasa Arab",
-    description: "Konsep belajar bahasa Arab untuk siswa SD/MI melalui kosakata, pelafalan, dan kalimat sederhana.",
-    scope: "Product concept · UI/UX",
+    description: "Media belajar bahasa Arab untuk siswa SD/MI melalui kosakata, pelafalan, dan kalimat sederhana.",
+    scope: "Konsep produk � UI/UX",
     image: "/images/manual/image(20261223-062714).webp",
     mobileImage: "/images/manual/image(20261223-062728).webp",
     imageAlt: "Tampilan platform pembelajaran bahasa Arab IfhamKids",
@@ -81,8 +81,8 @@ export const projects: Project[] = [
   {
     title: "CEKAT",
     category: "Platform kesehatan digital",
-    description: "Platform yang menggabungkan pemeriksaan risiko penyakit tidak menular, catatan nutrisi, dan sinkronisasi data.",
-    scope: "Problem framing · Product design",
+    description: "Platform kesehatan untuk membantu memantau risiko penyakit tidak menular, asupan nutrisi, dan data layanan.",
+    scope: "Perumusan masalah � Desain produk",
     image: "/images/manual/image(20261223-062748).webp",
     mobileImage: "/images/manual/image(20261223-062801).webp",
     imageAlt: "Tampilan platform kesehatan digital CEKAT",
@@ -92,8 +92,8 @@ export const projects: Project[] = [
   {
     title: "Undangan Pernikahan",
     category: "Undangan digital",
-    description: "Undangan pernikahan digital dengan pengalaman pembuka yang elegan, informasi acara, dan pemutar musik.",
-    scope: "Web development · Interactive experience",
+    description: "Undangan pernikahan digital yang memuat informasi acara, pembuka interaktif, dan pemutar musik.",
+    scope: "Pengembangan website � Pengalaman interaktif",
     image: "/images/manual/image(20261223-063340).webp",
     mobileImage: "/images/manual/image(20261223-063803).webp",
     imageAlt: "Tampilan undangan pernikahan digital",
@@ -101,3 +101,4 @@ export const projects: Project[] = [
     device: "laptop",
   },
 ];
+

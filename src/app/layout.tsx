@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { siteConfig } from "@/config/site";
 import "./globals.css";
 
-const title = "MARS Reka | Software House dan Solusi Digital Indonesia";
+const title = "MARS Reka | Website, Aplikasi Web, dan Sistem Informasi";
 const googleVerification = process.env.GOOGLE_SITE_VERIFICATION ?? "EYNn_eOPX0mmNaCYj8XHJMIGH3kJtgDupC6_LV5HXzQ";
 
 export const metadata: Metadata = {
@@ -17,11 +17,11 @@ export const metadata: Metadata = {
     "MARS Reka",
     "Mars Reka",
     "software house Indonesia",
-    "jasa pembuatan website",
-    "pengembangan aplikasi web",
+    "pengembangan website",
+    "aplikasi web",
     "sistem informasi",
-    "UI UX design",
-    "solusi digital bisnis",
+    "UI/UX",
+    "produk digital",
   ],
   authors: [{ name: "MARS Reka", url: siteConfig.url }],
   creator: "MARS Reka",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     siteName: "MARS Reka",
     locale: "id_ID",
     type: "website",
-    images: [{ url: "/images/hero.jpg", width: 1600, height: 900, alt: "MARS Reka - software house dan solusi digital" }],
+    images: [{ url: "/images/hero.jpg", width: 1600, height: 900, alt: "MARS Reka - website, aplikasi web, dan sistem informasi" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -66,13 +66,13 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         "@type": ["ProfessionalService", "Organization"],
         "@id": `${siteConfig.url}/#organization`,
         name: siteConfig.name,
-        alternateName: "MARS Reka Software House",
+        alternateName: "MARS Reka Software House Indonesia",
         url: siteConfig.url,
         image: `${siteConfig.url}/images/hero.jpg`,
         description: siteConfig.description,
         telephone: "+6282142179454",
         areaServed: { "@type": "Country", name: "Indonesia" },
-        serviceType: ["Software house", "Web development", "UI/UX design", "Sistem informasi", "Solusi digital"],
+        serviceType: ["Software house", "Pengembangan website", "Aplikasi web", "UI/UX", "Sistem informasi"],
         contactPoint: {
           "@type": "ContactPoint",
           telephone: "+6282142179454",

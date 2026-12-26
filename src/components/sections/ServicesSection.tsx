@@ -6,8 +6,8 @@ export function ServicesSection() {
     <section className="section section-services" id="services" aria-labelledby="services-heading">
       <div className="container">
         <div className="section-intro section-intro-wide">
-          <div><p className="eyebrow">02 / Keahlian kami</p><h2 id="services-heading">Teknologi yang dibangun sesuai kebutuhan.</h2></div>
-          <p>Dari konsep awal hingga implementasi, kami menyediakan layanan pengembangan digital yang disesuaikan dengan kebutuhan bisnis dan organisasi.</p>
+          <div><p className="eyebrow">02 / Layanan</p><h2 id="services-heading">Produk digital yang bisa digunakan.</h2></div>
+          <p>Kami membantu menyusun kebutuhan, merancang pengalaman pengguna, dan mengembangkan sistem yang dapat dipakai dalam pekerjaan sehari-hari.</p>
         </div>
         <div className="service-grid">
           {services.map((service) => (
@@ -23,3 +23,4 @@ export function ServicesSection() {
     </section>
   );
 }
+

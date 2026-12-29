@@ -27,6 +27,10 @@ export const metadata: Metadata = {
   creator: "MARS Reka",
   publisher: "MARS Reka",
   category: "technology",
+  icons: {
+    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
+    apple: "/icon.svg",
+  },
   alternates: { canonical: "/" },
   formatDetection: { telephone: false },
   robots: {

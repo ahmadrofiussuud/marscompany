@@ -7,7 +7,7 @@ export function HeroSection() {
       <div className="hero-overlay" />
       <div className="container hero-content">
         <p className="eyebrow eyebrow-light">MARS Reka � Website, aplikasi web, dan sistem informasi</p>
-        <h1 id="hero-heading">MARS Reka membangun produk digital yang siap digunakan.</h1>
+        <h1 id="hero-heading">Produk digital yang siap digunakan.</h1>
         <p className="hero-description">Kami membantu bisnis dan institusi merancang serta mengembangkan website, aplikasi web, dan sistem informasi yang mengikuti alur kerja penggunanya.</p>
         <div className="hero-actions">
           <a className="button button-light" href="#contact">Diskusikan kebutuhan <span aria-hidden="true">?</span></a>
